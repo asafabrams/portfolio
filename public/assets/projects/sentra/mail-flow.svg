@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual email review workflow</title>
+  <desc id="desc">Inbound mail passes to a context review. Policy routes the message to delivery or a review queue. An analyst records a release or hold decision.</desc>
+  <rect width="800" height="420" fill="#211d31"/>
+  <g fill="none" stroke="#a29ab7" stroke-width="2">
+    <path d="M205 194h48m-8-6 8 6-8 6M432 194h49m-8-6 8 6-8 6"/>
+    <path d="M609 194h30V125h32m-8-6 8 6-8 6m-54 63h30v77h32m-8-6 8 6-8 6M729 305v42H590m8-6-8 6 8 6"/>
+  </g>
+  <g fill="#302a45" stroke="#776f8f">
+    <rect x="48" y="160" width="157" height="68"/>
+    <rect x="253" y="160" width="179" height="68"/>
+    <rect x="481" y="160" width="128" height="68"/>
+    <rect x="671" y="91" width="113" height="68"/>
+    <rect x="671" y="237" width="113" height="68"/>
+    <rect x="416" y="317" width="174" height="60"/>
+  </g>
+  <g font-family="system-ui,sans-serif" fill="#f5f2ed" font-size="16">
+    <text x="48" y="60" fill="#dff36b" font-size="13" letter-spacing="3">CONCEPT ARCHITECTURE</text>
+    <text x="48" y="98" font-size="26">From inbound mail to analyst decision</text>
+    <text x="65" y="199">Inbound mail</text>
+    <text x="268" y="190">Context review</text><text x="268" y="211" fill="#ccc4da" font-size="12">Signals + AI summary</text>
+    <text x="496" y="199">Policy routing</text>
+    <text x="691" y="131">Deliver</text>
+    <text x="681" y="277">Review queue</text>
+    <text x="432" y="352">Release or hold</text>
+  </g>
+</svg>
